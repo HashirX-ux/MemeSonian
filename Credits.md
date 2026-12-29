@@ -6,15 +6,6 @@
 
 ---
 
-### Exhibit: Doge (Verified Information)
-* **Subject:** Kabosu (Doge) and owner Atsuko Sato
-* **Photographer:** Asanagi
-* **Date:** November 2, 2023
-* **Original Source:** Wikimedia Commons
-* **License:** [CC0 1.0](https://creativecommons.org)
-
----
-
 ### Exhibit: The Rickroll
 * **Image:** [Rick Astley Live in Singapore (2008)](https://flickr.com)
 * **Photographer:** Choo Chin Nian
