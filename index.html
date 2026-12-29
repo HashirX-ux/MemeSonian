@@ -8,13 +8,18 @@
 </head>
 <body>
 
-    <header>
+    <header id="home">
         <h1>The MemeSonian</h1>
         <p class="tagline">Remembering the jokes that raised us</p>
     </header>
+    <nav class="main-nav">
+    <a href="#home">Home</a>
+    <a href="#exhibits">Exhibits</a>
+    <a href="#about">About</a>
+    </nav>
 
     <main>
-        <section class="intro">
+        <section class="intro" id="about">
             <p>
                 Founded by a board of chronically online historian,MemeSonionn is committed to safeguarding
                 humanitys most vital cultural artifacts i.e Rage Comics, Vine compilations, and poorly cropped reaction images.
@@ -22,7 +27,26 @@
             </p>
         </section>
 
-        <section class="gallery" aria-label="Meme exhibits">
+<section class="exhibits" id="exhibits">
+
+    <div class="gallery-heading">
+        <p class="section-label">
+            THE MEMESONIAN ARCHIVES - COLLECTION 001
+        </p>
+
+        <h2>Exhibits &amp; Collections</h2>
+
+        <p class="section-description">
+            A chronological journey through the internet's
+            most unforgettable cultural artifacts.
+        </p>
+
+        <p class="collection-count">
+            10 PRESERVED INTERNET MEMES i.e 1991—2019
+        </p>
+    </div>
+
+    <div class="gallery" aria-label="Meme exhibits">
 
             <!-- Meme card 1 -->
             <article class="meme-card">
@@ -179,6 +203,8 @@
                         The name of the man is András Arató.
                         The funny part is the mismatch between
                         his happy pose and his suffering expression.
+                        Like the guy just saying "yeah um good" but dying
+                        from inside XD..
                     </p>
                 </div>
             </article>
@@ -249,8 +275,30 @@
                     </p>
                 </div>
             </article>
-        </section>
+
+                </div> 
+            </section> 
+
     </main>
+    <footer class="museum-footer">
+        <h2>The MemeSonian</h2>
+
+        <p class="footer-tagline">
+            Reincarnating the Internet history typesh..
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#exhibits">Exhibits</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 The MemeSonian. All memes preserved.</p>
+        </div>
+    </footer>
+
+
 </body>
 </html>
 
