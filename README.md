@@ -88,6 +88,12 @@ You can run the project on your computer without installing any dependencies.
  --> cd MemeSonian
 3.  Open "index.html" in your browser.
 
+### Some Stuff about Ai: 
+Yeah So I couldnt find any really good meme website templates on the internet. I wanted to make like an old measuem theme for my website and so
+in order to get those Designs, Ai was used to generate templates so that I could get a clear direction how should I design my website/ I generated
+about 10 Ai images (Which I removed because of copyright issues) and and about 5 templates and from those one, the First one caught my eye. A
+brown-white old asthetic themes website and so I used that templare :D/
+
 # Editor's Note: 
 Yes I will be adding more and more memes in the future. I thought this many would be enough for now My next plan is to also put the memes from 2020 to 2026 cause this also was the time when we got one of most intense memes of all time.. 
 
