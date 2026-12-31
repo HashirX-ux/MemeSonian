@@ -18,7 +18,7 @@ From the iconic reaction memes to the most stupid moments, we have everything he
 ---
 ## Features: 
 - **Retro Museum Design:** A vintage type inspired interface with an old aesthetic.
-- **Meme Collection:** A gallery featuring 10# iconic internet memes.
+- **Meme Collection:** A gallery featuring 12# iconic internet memes.
 - **Historical Descriptions:** Short descriptions introducing the background of each meme.
 - **Responsive Layout:** A gallery that adapts to desktop tablet and mobile screen sizes.
 - **Navigation:** Internal links to the home exhibits, and about sections.
@@ -36,10 +36,11 @@ The current collection includes:
 5. Is This a Pigeon?
 6. Rickroll
 7. Hide the Pain Harold
-8. 8. Nyan Cat
+8. Nyan Cat
 9. Side-Eye Chloe
 10. Grumpy Cat
-
+11. GIGA CHADD
+12. Galaxy Brain
 ---
 
 
